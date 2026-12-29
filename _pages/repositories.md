@@ -5,6 +5,7 @@ title: Code Repositories
 description: Featured repositories of code implementations for models and simulations that I have built.
 nav: true
 nav_order: 4
+nav_icon: fa-solid fa-code
 ---
 
 {% if site.data.repositories.github_users %}
