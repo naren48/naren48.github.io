@@ -7,6 +7,7 @@ importance: 2
 category: work
 related_publications: true
 ---
+*This project was done in collaboration with [Dr. Sougata Guha](https://scholar.google.com/citations?user=jJ4noRYAAAAJ) under the supervision of [Dr. Sudipto Muhuri](https://scholar.google.com/citations?user=Ll07FsIAAAAJ) and [Dr. Mithun K. Mitra](https://scholar.google.com/citations?user=7MbmRfAAAAAJ).*
 
 Inside our cells, molecular motors such as dynein and kinesin walk along microtubule filaments, carrying cargo from one place to another. Dynein has an unusual property called a **catch bond**: the harder it is pulled backwards, the *longer* it stays attached to the microtubule, which is the opposite of an ordinary bond.
 
