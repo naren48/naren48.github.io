@@ -3,7 +3,7 @@ layout: page
 title: music
 permalink: /music/
 description: Recordings and things I'm playing
-nav: true
+nav: false
 nav_order: 7
 nav_icon: fa-solid fa-music
 ---
