@@ -1,8 +1,9 @@
 ---
 layout: page
-title: submenus
+title: More
 nav: true
 nav_order: 8
+nav_icon: fa-solid fa-box-open
 dropdown: true
 children:
   - title: Bookshelf
