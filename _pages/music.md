@@ -1,6 +1,6 @@
 ---
 layout: page
-title: music
+title: Music
 permalink: /music/
 description: Recordings and things I'm playing
 nav: false
