@@ -42,12 +42,16 @@
       <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
         <ul class="navbar-nav navbar-menu-list flex-nowrap">
           {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
+            {% if page.permalink == '/' %}
+              {% assign about_title = page.title %}
+              {% assign about_icon = page.nav_icon %}
+            {% endif %}
           {% endfor %}
 
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
             <a class="nav-link" href="{{ '/' | relative_url }}">
+              {%- if about_icon %}<i class="{{ about_icon }}" aria-hidden="true"></i>&nbsp;{% endif -%}
               {{- about_title }}
               {% if page.permalink == '/' %}
                 <span class="sr-only">(current)</span>
@@ -76,6 +80,7 @@
                     aria-haspopup="true"
                     aria-expanded="false"
                   >
+                    {%- if p.nav_icon %}<i class="{{ p.nav_icon }}" aria-hidden="true"></i>&nbsp;{% endif -%}
                     {{- p.title }}
                     {% if page.title == p.title or has_active_child %}
                       <span class="sr-only">(current)</span>
@@ -90,6 +95,7 @@
                           class="dropdown-item {% if page.title == child.title %}active{% endif %}"
                           href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | relative_url }}{% endif %}"
                         >
+                          {%- if child.nav_icon %}<i class="{{ child.nav_icon }}" aria-hidden="true"></i>&nbsp;{% endif -%}
                           {{- child.title -}}
                         </a>
                       {% endif %}
@@ -107,6 +113,7 @@
                     {%- assign url = p.url -%}
                   {%- endif %}
                   <a class="nav-link" href="{{ url | relative_url }}">
+                    {%- if p.nav_icon %}<i class="{{ p.nav_icon }}" aria-hidden="true"></i>&nbsp;{% endif -%}
                     {{- p.title }}
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
