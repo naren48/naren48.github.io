@@ -1,9 +1,10 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
+title: Blog
 nav: true
 nav_order: 1
+nav_icon: fa-solid fa-pen-nib
 pagination:
   enabled: true
   collection: posts
